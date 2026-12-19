@@ -15,7 +15,7 @@ Read [project context](../../CONTEXT.md), then fingerprint the checked-out engin
 
 ## First smoke slice: Rustgarden
 
-Use the already-pushed `feat/3d-episode-1` branch, not a new engine. In a fresh browser profile, open `/play?quality=low`. Start Episode 1, move Thomas to the first marker, inspect it, observe feedback, and confirm that refresh resumes and New game resets progress. On a touch-size viewport verify the movement, Use, Ping and Clues controls, then verify `/game` still works. Keep fiction nonviolent; no new dependency, real data, model calls or external media are needed for this test.
+Use the already-pushed `feat/3d-episode-1` branch, not a new engine. In a fresh browser profile, open `/play?play3d=1&quality=low`. Start Episode 1, move Thomas to the first marker, inspect it, observe feedback, and confirm that refresh resumes and New game resets progress. On a touch-size viewport verify the movement, Use, Ping and Clues controls, then verify `/game` still works. Keep fiction nonviolent; no new dependency, real data, model calls or external media are needed for this test.
 
 With text access only, return a plan. With authorized build tools, record exact commit, dependency/install result, typecheck, tests and build, and browser/device receipts. A source walk or a mock does not prove the runtime. Stop on the first blocker and preserve the existing game; do not downgrade pins or route around release gates.
 
