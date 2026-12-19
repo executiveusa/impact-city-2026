@@ -1,0 +1,8 @@
+project: impact-city-2026
+entry: AGENTS.md
+context: CONTEXT.md
+skill: game-dev-skills/impact-city/SKILL.md
+house:
+  repository: executiveusa/vibe-engineering
+  sourceCommit: ea50f6b889fb67a8068a1289ad5af6de1a9b30b4
+mode: plan-and-verify
